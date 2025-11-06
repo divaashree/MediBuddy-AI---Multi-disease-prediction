@@ -1,0 +1,8 @@
+numpy==1.26.0
+pandas==2.1.4
+matplotlib==3.8.2
+seaborn==0.13.0
+flask==2.3.3
+joblib==1.3.2
+tensorflow==2.15.0
+# scikit-learn==1.3.2  # Optional - comment out if it fails
