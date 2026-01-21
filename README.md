@@ -31,7 +31,7 @@ The system uses pre-trained ML models to help users assess their health conditio
 3. The Flask backend loads the respective ML model and predicts the health status  
 4. The prediction result (“Positive” / “Negative”) is displayed on the webpage instantly  
 
----
+
 
 
 
